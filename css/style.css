@@ -1,0 +1,175 @@
+/* Resets(yeniden ayarlanan css kodları)*/
+*{
+  margin: 0;
+  padding: 0;
+}
+ body{
+   color: darkslategray; /* Web Sitesinin Genel Yazı Rengi */
+   
+    }
+
+ul{
+  list-style-type: none; /*Listeleme stil tipini kaldırma*/
+
+}
+
+button{
+   padding: 14px 16px;  /*üst-alt:14px, sağ-sol:16px*/
+    border: none; /*kenarlıkları kaldır*/
+  border-radius: 5px; /* kenar ovallığı*/
+  cursor: pointer; /*Fare işaretini tıklama işareti olarak değiştirir */
+  font-weight: bold; /*yazı tipi kalınlığı*/
+
+}
+
+a{
+  text-decoration: none; /*Altı cizili halini kaldırma*/
+}
+
+img{
+width: 100%;  /*İçinde bulunduğu etiket kadar yer kapla*/
+}
+
+p{
+  line-height: 1.5; /* Satır yüksekliği. Varsayılan değeri punto (pt)*/
+  text-align: justify; /*Yazıyı iki yana yaslama*/
+}
+
+ /* Header */
+
+   header{
+     background-color: cornsilk;    /* Arkaplan rengi  */
+   text-align: center;  /* Metin Hizalama (sağa,sola ,ortaya,iki yana)    */
+ color: darkslategray;  /* Yazı rengi   */
+  height: 300px;  /* Yükseklik */
+  display: flex;                  /* Flexbox aktif et */
+  justify-content: center;        /* Yatay ortalama */
+  align-items: center;            /* Dikey ortalama */
+   }        
+
+  header h1{
+   font-family:  "Bebas Neue", sans-serif;
+   margin-bottom: 20px;
+  }
+
+  header p {
+    margin-bottom: 20px;
+  }
+
+  header button{
+    background-color: burlywood;
+    color: darkslategray;
+  }
+
+/* Nav */
+nav ul {
+  background-color: burlywood;
+  display: flex; /*Flexbox ile öğeleri yan yana getirme*/
+justify-content: center; /* Yatayda hizalama sağlar*/
+}
+
+nav ul li a {
+ display: block;
+  padding: 20px; 
+  color: cornsilk;
+}
+
+/* Main*/
+main{
+display: flex;
+max-width: 1280px; /* En fazla alabileceği genişlik*/
+margin: 0% auto; /*Genişlik verilen durumlarda kalıplaşmış ortalama yönetimi*/
+gap: 20px; /* gönderiler ve yan bölüm arası boşluk verme */
+margin-top: 20px; /*nav ile menü arasına boşluk verme*/
+}
+
+main section{
+flex: 2; /*2 kat oranında büyü*/
+}
+
+main div{
+flex: 1; /*1 kat oranında büyü*/
+}
+
+/* Kartlar (Cards) */
+.card{ /*Card adlı sınıf (Class) oluşturma*/
+  background-color: cornsilk;
+  padding: 20px;
+  border-radius: 6px;
+margin: 20px;
+}
+
+.card img{
+  border-radius: 5px;
+}
+
+.card-date{
+  margin: 10px 0;
+}
+
+/* Sağ Taraf */
+
+.sidebar {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar div {
+    padding: 15px;
+    border-radius: 6px;
+  
+}
+
+.sidebar img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.social .icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 10px;
+    padding: 15px;
+}
+
+.social img {
+    width: 40px;
+}
+
+.popular{
+  margin: 0px;
+  padding: 0px;
+  width:auto ;
+  height: auto;
+
+}
+
+footer {
+    background-color: #f1b800;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+    color: #333;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: #333;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
