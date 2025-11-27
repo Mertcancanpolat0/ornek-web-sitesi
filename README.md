@@ -6,4 +6,4 @@
 **Özellikler**: Header Bölümü,Navigasyon Menüsü,Ana İçerik (Main),Sidebar (Sağ Menü),Footer
 
 **Bölümler**: Hakkımda Bölümü,Çalışmalarım,İletişim
- **Web Site Linki**:
+ **Web Site Linki**: https://mertcancanpolat0.github.io/ornek-web-sitesi/
